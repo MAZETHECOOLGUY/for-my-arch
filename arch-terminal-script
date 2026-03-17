@@ -1,0 +1,1 @@
+yay -S --needed --noconfirm visual-studio-code-bin zen-browser-bin clion telegram-desktop termius steam && npm install -g @anthropic-ai/claude-code
